@@ -1,10 +1,10 @@
-📦 Supply Chain Analysis
+# 📦 Supply Chain Analysis
 
-📌 Project Overview
+## 📌 Project Overview
 
 This project focuses on analyzing supply chain data to evaluate delivery performance and identify operational inefficiencies. The analysis aims to understand patterns in order fulfillment, detect bottlenecks, and highlight areas for improvement.
 
-🎯 Objective
+## 🎯 Objective
 
 - Analyze delivery performance across different factors
   
@@ -14,7 +14,7 @@ This project focuses on analyzing supply chain data to evaluate delivery perform
   
 - Provide data-driven insights for better decision-making
   
-🔍 Analysis Highlights
+## 🔍 Analysis Highlights
 
 - Explored delivery trends and delay patterns
   
@@ -24,10 +24,10 @@ This project focuses on analyzing supply chain data to evaluate delivery perform
   
 - Conducted root cause analysis for inefficiencies
   
-🚀 Outcome
+## 🚀 Outcome
 
 The project delivers meaningful insights that help improve delivery reliability, optimize processes, and support strategic business decisions.
 
-🛠️ Tools Used
+## 🛠️ Tools Used
 
 - Python
